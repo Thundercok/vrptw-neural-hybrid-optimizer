@@ -85,3 +85,13 @@ audit_bib_results.json
 /posters/Poster_VRPTW_NCKHSV_2026*.pptx
 /src/rl_alns_dr_v15.safetensors
 /workspace-artifacts/
+
+# IEEE Access resubmission packages (reviewer correspondence stays local)
+/Access-2026-45322_*.zip
+/docs/Access-2026-45322_*
+/docs/claude_rescue_handoff_*.md
+/VRPTW-Research-Optimization/
+
+# New Numba JIT caches (the frozen pilot's caches stay tracked)
+*.nbi
+*.nbc
