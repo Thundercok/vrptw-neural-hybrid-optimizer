@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "VRPTW Neural Hybrid Optimizer"
+abstract: "Tri-level hybrid DDQN-ALNS with GNN edge guidance for the vehicle routing problem with time windows (VRPTW)."
+authors:
+  - family-names: "Huynh"
+    given-names: "Nhat Huy"
+repository-code: "https://github.com/Thundercok/vrptw-neural-hybrid-optimizer"
+license: MIT
