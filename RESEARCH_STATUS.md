@@ -1,6 +1,7 @@
 # Research Status
 
-**Status: Research frozen — manuscript under review**  
+**Research status: Frozen**  
+**Manuscript status: Under review (author-reported; repository evidence alone does not verify the journal portal status)**  
 **Last updated: 28 November 2026**
 
 ## 1. Project scope
@@ -38,7 +39,20 @@ Earlier fixed-iteration comparisons and associated superiority claims were withd
 
 Those historical files remain in the repository for traceability. They are not evidence for the revised manuscript's conclusions and should not be cited as current results.
 
-## 5. Research freeze and maintenance policy
+## 5. Manuscript provenance
+
+The repository retains both the original submitted LaTeX source and the revised manuscript source:
+
+- Original submitted source: `docs/manuscript_submitted.tex` (Git blob SHA `b4ba004c54ef5fb3cd3e53794d1b199a1e249472`).
+- Revised source: `docs/manuscript.tex` (Git blob SHA `43a3f74492abd919f3925a74cd18af7d81b53a33`).
+- Current manuscript PDF: `docs/manuscript.pdf` (Git blob SHA `7d5203de9afb35fafff55b7651d3edf1adb567a4`).
+- Highlighted LaTeX diff: `docs/manuscript_highlight.tex`; its header identifies the original source as dated 1 November 2026 and the revised source as dated 14 November 2026.
+
+The revised source and PDF were last changed together in commit `989db71e834bc55092fed98a89d3444a283b21c7` (13 November 2026). That commit states that both PDFs were rebuilt and were 18 pages. A comparison from that commit to the current `main` head (`f678c98acdd3e48dbca7fda011db8a2c38945703`) shows no later changes to either manuscript artifact.
+
+This establishes Git-level provenance and that the PDF and source were co-updated. It does **not** establish a byte-for-byte or visual PDF-to-LaTeX comparison: the connected repository reader could retrieve the PDF's Git blob SHA but not its binary contents. The exact file submitted through the journal portal should therefore be checked against the retained submission package or portal receipt before making a stronger claim.
+
+## 6. Research freeze and maintenance policy
 
 While the manuscript is under review:
 
@@ -49,7 +63,7 @@ While the manuscript is under review:
 - Any discovered issue affecting validity or reproducibility will be documented explicitly rather than silently patched.
 - Review-driven scientific changes will be made in a separately documented revision, preserving the submitted version and its evidence.
 
-## 6. Interpretation
+## 7. Interpretation
 
 The reported findings apply only to the tested implementations, instances, configurations, baselines, seeds, and time budgets.
 
