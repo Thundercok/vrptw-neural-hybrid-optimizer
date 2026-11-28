@@ -11,6 +11,15 @@ A hybrid **Deep Reinforcement Learning (Dueling DDQN)** and **Adaptive Large Nei
 
 ---
 
+## Contents
+
+- [Mathematical Formulation](#1-mathematical-formulation)
+- [Evaluation](#2-evaluation)
+- [Repository Architecture](#3-repository-architecture)
+- [Reproducibility & Quickstart](#4-reproducibility--quickstart)
+
+---
+
 ## 1. Mathematical Formulation
 
 Given a complete directed graph $\mathcal{G} = (\mathcal{V}, \mathcal{A})$ where $\mathcal{V} = \{0, 1, \dots, n\}$ denotes the depot ($0$) and customer set $\mathcal{V}_c = \mathcal{V} \setminus \{0\}$, each customer $i \in \mathcal{V}_c$ has demand $q_i$, service duration $s_i$, and hard time window $[e_i, l_i]$.
