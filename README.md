@@ -3,7 +3,7 @@
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![Numba JIT](https://img.shields.io/badge/accelerated-Numba%20JIT-orange.svg)](https://numba.pydata.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![Status](https://img.shields.io/badge/status-research%20reproducible-purple.svg)](docs/manuscript.pdf)
+[![Status](https://img.shields.io/badge/status-manuscript%20under%20review-blue.svg)](docs/RESEARCH_STATUS.md)
 
 A hybrid **Deep Reinforcement Learning (Dueling DDQN)** and **Adaptive Large Neighborhood Search (ALNS)** solver with time-limited **MILP set partitioning** (HiGHS) for the Vehicle Routing Problem with Time Windows ($\text{VRPTW}$). Constraint feasibility checks and route cost evaluations are compiled to native machine code via **Numba JIT** kernels.
 
@@ -132,7 +132,7 @@ To verify reported statistics and tables directly from the recorded benchmark ou
 # 1. Integrity auditor: checks the earlier fixed-iteration tables, not the rerun (see docs/evidence_index.md)
 uv run python scripts/audit_paper_integrity.py
 
-# 2. Analysis of the November 2026 wall-clock rerun (needs the rerun records, not yet published)
+# 2. Recompute the November 2026 wall-clock rerun statistics (compact records are committed)
 uv run python scripts/analyze_ges_rerun.py
 ```
 
